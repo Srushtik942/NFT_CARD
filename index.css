@@ -62,7 +62,7 @@ font-family: 'Outfit', sans-serif;
     width: 100%;
 }
 
-.card__title{
+.card__title h1{
     color:white;
     font-size: 20px;
     font-weight: bold;
